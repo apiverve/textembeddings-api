@@ -1,7 +1,7 @@
 {
     "name": "apiverve/textembeddings",
     "description": "Text Embeddings turns a sentence, paragraph or short document into a 384-dimension vector that captures its meaning, ready for semantic search, clustering, deduplication and recommendations. Send one text or a batch of up to 32, and add a compare text to get the cosine similarity of each one to it in the same call.",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "type": "library",
     "license": "MIT",
     "authors": [
